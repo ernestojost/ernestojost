@@ -20,11 +20,9 @@ Full-stack web developer from **Montevideo, Uruguay**, building for the web sinc
 
 ## Projects
 
-| | |
-|---|---|
-| **[tollbar](https://github.com/ernestojost/tollbar)** | Code review before you deploy, for people who ship without pull requests. Deterministic rules first, then the AI you already have. · [Website](https://ernestojost.github.io/tollbar/) |
-| **[stockmanager](https://github.com/ernestojost/stockmanager)** | Inventory and order management system with React, Express and MySQL. · [Live demo](https://stockmanager.reddevs.net) |
-| **[numerito](https://github.com/ernestojost/numerito)** | Online booking platform for local businesses: Next.js + Express + PostgreSQL monorepo. *Work in progress.* |
+- **[tollbar](https://github.com/ernestojost/tollbar)**: code review before you deploy, for people who ship without pull requests. Deterministic rules first, then the AI you already have. [Website](https://ernestojost.github.io/tollbar/)
+- **[stockmanager](https://github.com/ernestojost/stockmanager)**: inventory and order management system with React, Express and MySQL. [Live demo](https://stockmanager.reddevs.net)
+- **[numerito](https://github.com/ernestojost/numerito)**: online booking platform for local businesses, a Next.js + Express + PostgreSQL monorepo. *Work in progress.*
 
 ## Contact
 
